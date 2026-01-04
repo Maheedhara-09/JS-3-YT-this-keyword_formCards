@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+<body class="bg-black min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-6xl">
+        <!-- Add User Form -->
+        <div class="bg-neutral-900 rounded-2xl p-8 mb-8 max-w-md mx-auto shadow-2xl hover:shadow-3xl">
+            <h2 class="text-gray-400 text-xl font-semibold mb-6 text-center">Add User</h2>
+
+            <form class="space-y-6">
+                <div>
+                    <label for="name" class="block text-gray-400 text-sm mb-2">Name</label>
+                    <input id="name" type="text"
+                        class="w-full bg-neutral-800 border border-neutral-700 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-neutral-500 focus:bg-neutral-750">
+                </div>
+
+                <div>
+                    <label for="role" class="block text-gray-400 text-sm mb-2">Role</label>
+                    <input id="role" type="text"
+                        class="w-full bg-neutral-800 border border-neutral-700 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-neutral-500 focus:bg-neutral-750">
+                </div>
+
+                <div>
+                    <label for="bio" class="block text-gray-400 text-sm mb-2">Bio</label>
+                    <textarea id="bio" rows="4"
+                        class="w-full bg-neutral-800 border border-neutral-700 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-neutral-500 focus:bg-neutral-750 resize-none"></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-gray-400 text-sm mb-2">Photo URL</label>
+                    <input id="photo" type="text"
+                        class="w-full bg-neutral-800 border border-neutral-700 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-neutral-500 focus:bg-neutral-750">
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-neutral-800 hover:bg-neutral-700 text-gray-300 font-medium py-3 rounded-lg hover:scale-105 active:scale-95">
+                    Submit
+                </button>
+            </form>
+        </div>
+
+        <!-- User Cards -->
+        <div class="users grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Card 1 -->
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
